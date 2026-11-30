@@ -1,0 +1,63 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 版本号，例如 1.1.5
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 打包已提交的 xcframework
+        run: |
+          set -euo pipefail
+          test -d VCSClientKit.xcframework
+          test -d VCSClientLib.xcframework
+          test -d AgoraRtmKit.xcframework
+          test -d VCSClient.bundle
+          mkdir -p dist
+          for name in VCSClientKit VCSClientLib AgoraRtmKit; do
+            ditto -c -k --keepParent "${name}.xcframework" "dist/${name}.xcframework.zip"
+          done
+          ditto -c -k --keepParent VCSClient.bundle dist/VCSClient.bundle.zip
+
+      - name: 写入 Package.swift 并打标签
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          if git rev-parse -q --verify "refs/tags/${VERSION}" >/dev/null; then
+            echo "标签 ${VERSION} 已存在，换一个版本号再发"
+            exit 1
+          fi
+          kit=$(swift package compute-checksum dist/VCSClientKit.xcframework.zip)
+          lib=$(swift package compute-checksum dist/VCSClientLib.xcframework.zip)
+          rtm=$(swift package compute-checksum dist/AgoraRtmKit.xcframework.zip)
+          bash scripts/write-package.sh "${VERSION}" "${kit}" "${lib}" "${rtm}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Package.swift
+          git commit -m "release: ${VERSION}"
+          git tag "${VERSION}"
+          git push origin HEAD:main
+          git push origin "${VERSION}"
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.version }}
+          name: ${{ inputs.version }}
+          files: |
+            dist/VCSClientKit.xcframework.zip
+            dist/VCSClientLib.xcframework.zip
+            dist/AgoraRtmKit.xcframework.zip
+            dist/VCSClient.bundle.zip
+          generate_release_notes: false
