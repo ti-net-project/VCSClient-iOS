@@ -28,17 +28,24 @@ NS_ASSUME_NONNULL_BEGIN
 /// 判断字典是否包含某个key
 + (BOOL)dictionary:(id)dict containsKey:(NSString *)key;
 
-/// 校验预约或一键邀请链接。通过时返回 nil。
+/// 打开链接不再因缺参、空格或 source 拒绝，始终返回 nil。
 + (nullable NSString *)subscribeLinkError:(nullable NSDictionary *)linkParams;
 
-/// 校验预约链接 query。通过时返回 nil，并留给下一次访客邀请补进预约字段。
+/// 收下链接上的全部参数。不因缺参、空格或 source 拒绝。
+/// 发起后参数仍在，重新发起会再带同一份；新链接进来会换掉上一次的参数。
 + (nullable NSString *)acceptSubscribeLink:(nullable NSDictionary *)linkParams;
 
-/// 登录或发起通话失败时丢掉已接收的预约链接参数。
+/// 关闭链接时丢掉已接收的预约或邀请参数。
 + (void)clearSubscribeLink;
 
-/// 取出并清除已接收的预约链接参数。
+/// 读取已接收的预约或邀请参数，不清除。重新发起仍用同一份。
++ (nullable NSDictionary *)pendingSubscribeLink;
+
+/// 取出并清除已接收的预约链接参数。发起通话不会调用。
 + (nullable NSDictionary *)consumeSubscribeLink;
+
+/// source=3 且不能发起：过期时间不是正整数、签名为空、已经过期，或两者都没带。其它来源返回 NO。不在手机上验签。
++ (BOOL)isPendingInviteExpired;
 
 /// 组装整体消息格式 发送接口使用
 /// - Parameters:

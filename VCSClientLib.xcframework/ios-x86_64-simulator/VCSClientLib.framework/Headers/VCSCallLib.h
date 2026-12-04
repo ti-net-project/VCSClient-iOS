@@ -51,8 +51,23 @@ NS_ASSUME_NONNULL_BEGIN
 /// 登录RTM
 -(void)vcsLoginRTMWithToken:(NSString *)token Success:(void (^)(void))successBlock error:(void (^)(VCSError *error))errorBlock;
 
-/// 当前 RTM 链路是否已连接。仅 AgoraRtmLinkStateConnected 返回 YES。
+/// 业务 RTM 链路是否已连接。仅业务会话处于 AgoraRtmLinkStateConnected 返回 YES；history-only 只读连接返回 NO。
 - (BOOL)vcsRtmLinkConnected;
+
+/// 当前 RTM 是否已有正在进行或已连接的会话。
+- (BOOL)vcsRtmIsLoggedInOrConnecting;
+
+/// 当前是否处于通话中或排队等待接通中（线程安全）。
+@property (atomic, assign) BOOL vcsCallInProgress;
+
+/// 续期或重新取 token 失败后为 YES。下次登录先退出再登录。通话中不拆当前连接。
+- (BOOL)vcsSignalingNeedsRelogin;
+
+/// 终态时先取新的访客信息并重新登录，成功后再继续邀请。未处于终态时直接成功。
+- (void)vcsReloginIfSignalingTerminalWithConfigId:(NSString *)configId
+                                        visitorId:(NSString *)visitorId
+                                          success:(void (^)(void))successBlock
+                                            error:(void (^)(VCSError *error))errorBlock;
 
 /// 插件或平台地址变了。下一次 login 先拆掉旧的实时连接。
 - (void)vcsMarkRtmResetRequired;
@@ -121,6 +136,24 @@ NS_ASSUME_NONNULL_BEGIN
 ///   - messageData: 文本内容
 ///   - aCompletionBlock: 请求回调
 - (void)vcsSendChatTextMessage:(VCSMessage *)message withMessageData:(NSDictionary *)messageData withCompletion:(void (^)(VCSError *error))aCompletionBlock;
+
+/// 用会话 ID 前 36 位作为频道，从已登录的 RTM 拉取聊天记录。
+- (void)vcsLoadVisitorChatHistory:(NSString *)sessionId completion:(void (^)(NSArray *items, NSString *errorText))completion;
+
+/// 用会话 ID 前 36 位作为频道拉取聊天记录；RTM 未就绪时自动按五态决策连接或复用。
+- (void)vcsLoadVisitorChatHistory:(NSString *)sessionId
+                        visitorId:(NSString *)visitorId
+                         configId:(NSString *)configId
+                       completion:(void (^)(NSArray *items, NSString * _Nullable errorText))completion;
+
+/// 支持取消令牌的历史聊天记录拉取入口（页面退出时可通过 vcsCancelHistoryLoadWithToken: 取消回调与后续分页）。
+- (NSUUID *)vcsLoadVisitorChatHistory:(NSString *)sessionId
+                            visitorId:(NSString *)visitorId
+                             configId:(NSString *)configId
+                 cancelableCompletion:(void (^)(NSArray *items, NSString * _Nullable errorText))completion;
+
+/// 取消指定历史消息拉取任务。
+- (void)vcsCancelHistoryLoadWithToken:(nullable NSUUID *)token;
 
 /// 上传媒体资源
 /// - Parameters:

@@ -32,6 +32,9 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (VCSError *)initializeSDKWithOptions:(VCSInitOption *)aOptions;
 
+/// 历史专用初始化。仅校验 endpoint 合法且 enterpriseId > 0，不要求 configId。
+- (nullable VCSError *)initializeHistoryWithEndpoint:(NSString *)endpoint enterpriseId:(NSInteger)enterpriseId;
+
 /// 返回Lib层SDK版本
 + (NSString *)sdkVersion;
 
@@ -40,6 +43,21 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 返回客服服务器地址
 - (NSString *)rtcEndpoint;
+
+/// 返回当前初始化使用的配置 ID
+- (NSString *)configId;
+
+/// 返回当前初始化使用的企业 ID（未配置时返回 0）
+- (NSInteger)enterpriseId;
+
+/// 最近一次初始化配置。
+- (VCSInitOption *)options;
+
+/// 只给 destroy 使用：清掉 initializeSDKWithOptions: 保存的配置。logout 不得调用。
+- (void)vcsClearStoredInitialization;
+
+/// 访客历史通话列表。
+- (void)visitorHistorySessions:(NSDictionary *)body completion:(void (^)(id responseObject, VCSError *error))completion;
 
 /// 添加 info 类型自定义日志
 /// - Parameters:

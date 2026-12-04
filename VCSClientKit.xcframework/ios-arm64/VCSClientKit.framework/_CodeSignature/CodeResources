@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/VCSClientCallKit.h</key>
 		<data>
-		rdPpw8iILcB+zb+5mLtoXZWeI8I=
+		qj2iH6xdn0hyUdRGJk9I1UFBj1Q=
 		</data>
 		<key>Headers/VCSClientKit.h</key>
 		<data>
@@ -24,10 +24,40 @@
 		<data>
 		WdvkYGa792d1h6YthPwcf6d0g5k=
 		</data>
+		<key>Icons.bundle/Assets.car</key>
+		<data>
+		/CZmWBDS6mr09fttAs+N07ZrOg8=
+		</data>
+		<key>Icons.bundle/Info.plist</key>
+		<data>
+		OiBkMwwURjIR7XVPP63RRCsNnmk=
+		</data>
 		<key>Info.plist</key>
 		<data>
-		2JBEHGcHeSJ2UPzye01X7gZgtfg=
+		YUUS5a4VgsEHrrLopd1qQHnEJug=
 		</data>
+		<key>LocalizedStrings.bundle/Info.plist</key>
+		<data>
+		HJirIzdzcwRpb/oxJ9SYGDeCB+M=
+		</data>
+		<key>LocalizedStrings.bundle/en.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			bvUK+JxrWgD3AUlSc/V1SrMyxXM=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>LocalizedStrings.bundle/zh-Hans.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			qAViDNB4OBuaArmNyG8tHO2orl0=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
 		<key>Modules/module.modulemap</key>
 		<data>
 		Mm22Szq6Br2p/SPE4wSM0R+RuL8=
@@ -228,6 +258,50 @@
 		<data>
 		SJGvyF7W0Q8FHcZDE+rzIzC0IcE=
 		</data>
+		<key>Whiteboard.bundle/0faeabd</key>
+		<data>
+		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+		</data>
+		<key>Whiteboard.bundle/Info.plist</key>
+		<data>
+		RYs2eHbBJ6r2Llil1JWG1hW+RS8=
+		</data>
+		<key>Whiteboard.bundle/index.html</key>
+		<data>
+		52hQE0SNEpUT8fy+iKk05poZ2TU=
+		</data>
+		<key>Whiteboard.bundle/main.6fb3a392.js</key>
+		<data>
+		NlU5JJql7LIA8lY8SWR+YMX5bNY=
+		</data>
+		<key>Whiteboard.bundle/main.css</key>
+		<data>
+		yI9HKGKAHooveF6leoQFEfFCxIg=
+		</data>
+		<key>Whiteboard.bundle/netless.1b3d14de.js</key>
+		<data>
+		HO6LkaF/xGg0mvsfarVQgyd7GbY=
+		</data>
+		<key>Whiteboard.bundle/netless.css</key>
+		<data>
+		33j5EtKBJ/uO0mINcm9SGlcsaHo=
+		</data>
+		<key>Whiteboard.bundle/runtime.42cce1dd.js</key>
+		<data>
+		RhYNPokphlo6gRD1AmNctBXOb+4=
+		</data>
+		<key>Whiteboard.bundle/vendor.cf7bef63.js</key>
+		<data>
+		RLF2J4pcfZhh+Mk99wqbRmtlkl4=
+		</data>
+		<key>Whiteboard.bundle/video.b3db6331.js</key>
+		<data>
+		ldp/zRcRlJ73MdspmGg0kN1StTM=
+		</data>
+		<key>Whiteboard.bundle/web-sdk.057aec01.js</key>
+		<data>
+		XsDWBGaa16+1a15o9yZIp0Ut0LY=
+		</data>
 		<key>bg_rl_satisfaction.png</key>
 		<data>
 		vk1eDSkUtXFm4hU8zh9hT/FS7Dk=
@@ -261,7 +335,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7qQ6YgJmph6oxF0BGoQ/b+xXDoY9RiGsNDrnPnlr77E=
+			u5sIRXLeZ707ruv6IR6rZ1gTKFo8/cVkqIgeXf9jhk8=
 			</data>
 		</dict>
 		<key>Headers/VCSClientKit.h</key>
@@ -277,6 +351,45 @@
 			<data>
 			N6kVVa9FErUmHJeiCyRmrGAQtuU4IcGkltR45ab65eA=
 			</data>
+		</dict>
+		<key>Icons.bundle/Assets.car</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2w33m9cfuTEnAPVC0zRsQHv42gZ6uA/J9eBWN4j9Jlw=
+			</data>
+		</dict>
+		<key>Icons.bundle/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			nSpgJIqcfKOT+C7sd+SyTBoQT2ItFAYaEiIoW+6iAvA=
+			</data>
+		</dict>
+		<key>LocalizedStrings.bundle/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			JeGFQoWDftHNwN7wbRqYYyX0z+89+7kZjSbzXZ/+YS4=
+			</data>
+		</dict>
+		<key>LocalizedStrings.bundle/en.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ekquNLhgiv4jojokCUVjhHYbHA+7X3MgoWO5nrKfA3I=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>LocalizedStrings.bundle/zh-Hans.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			J3aSMcScm4l4udBb4+ikC7nJ1zTE4RW6m0LQvSVw0p0=
+			</data>
+			<key>optional</key>
+			<true/>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
@@ -545,6 +658,83 @@
 			<key>hash2</key>
 			<data>
 			00JDMGsQHkcm1SXFpezvkoOB18yZkB25+1+Ja7NE/nI=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/0faeabd</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MP/aeyVacZ+97Vyyju1WTEdnjBI1SGZz8QM65MzhKkA=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/index.html</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XzyztwWVbeYsDFjgEaOtSK79oHP7ilW5d82iiffp5ZY=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/main.6fb3a392.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			g3G3wMFbrjK9geUd28B/ZzUobOeiBA0MzoOwQb4V44E=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/main.css</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3sBCOnBgn/jBk0gBH4PdQBRusgJnEawronI+3xU9/5M=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/netless.1b3d14de.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			9y94S/MMJO7DXadGTDGmfAZRF38nEQIjZukEAArNp/g=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/netless.css</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lX2GcJfS12VSayZBgr9Il8ENxUKsHpOxVm/CzPesxqE=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/runtime.42cce1dd.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			wXqpWLr5ZcvoY1KuNqSHZeJA7+/8JRQEuOFZfH/mPTg=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/vendor.cf7bef63.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6n473Dc86sLTiPb6Oyx/wnXF9vY0Zcie4XWVCuRipSk=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/video.b3db6331.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			o0seVhPQWAKEH2zJMCmMrV1EMyIKJPw7aSJPoq4tSGA=
+			</data>
+		</dict>
+		<key>Whiteboard.bundle/web-sdk.057aec01.js</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lf6HVAipNjsAIojoiWzc/Dd6Heh0m91w3SYE6cgzMd8=
 			</data>
 		</dict>
 		<key>bg_rl_satisfaction.png</key>

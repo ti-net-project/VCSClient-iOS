@@ -18,15 +18,15 @@
 		</data>
 		<key>Headers/VCSCallLib.h</key>
 		<data>
-		gb9h7YlTh7bLWJX+mmIoaehFqUY=
+		cWo64bExKeyu9B5MZsZRoXzMwgw=
 		</data>
 		<key>Headers/VCSCallLibEventDelegate.h</key>
 		<data>
-		qCXgYRuUadKoRvkPVSvitef5Xbc=
+		eKFZ3hBoKNcrQiDVO9bU8BYRM6Q=
 		</data>
 		<key>Headers/VCSClient.h</key>
 		<data>
-		ZCuX5WqomgTvxq5v0y8kVlMfm3Y=
+		a3qNOTOhp65E6lm7PzB1Sp7ZwOk=
 		</data>
 		<key>Headers/VCSClientDelegate.h</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Headers/VCSClientLib.h</key>
 		<data>
-		asO7gC3PnLqOYX56MvR6ksb1dEQ=
+		E7aI60ihFIzlIvG6VP9mepeUWWM=
 		</data>
 		<key>Headers/VCSCommonUtils.h</key>
 		<data>
-		dQHwU/HLbTXSenKsjtx6yoJ2ddQ=
+		7vhVLlgKVVpvbHirllWzejRY6ZY=
 		</data>
 		<key>Headers/VCSError.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Headers/VCSInitOption.h</key>
 		<data>
-		uE7WNeQqlJ/Mk4oD7BVkO9WucOk=
+		Z6O0K3Kl2JcMpWYj0IbS1Tnaizw=
 		</data>
 		<key>Headers/VCSKeyCenter.h</key>
 		<data>
@@ -62,11 +62,23 @@
 		</data>
 		<key>Headers/VCSRtmLoginGate.h</key>
 		<data>
-		JD5baDQQmnShzoaC8Ri7PE8XjVo=
+		d08DeXIk9fYaVNbvwaPzxeh5uSY=
+		</data>
+		<key>Headers/VCSSdkCloseEvent.h</key>
+		<data>
+		cqlcW/0CD9zMtXa8GRmU6n6G2NA=
+		</data>
+		<key>Headers/VCSSdkDestroyGate.h</key>
+		<data>
+		dY039fnBZOXNASY1jj2GN+QqWKE=
+		</data>
+		<key>Headers/VCSVisitorOutcome.h</key>
+		<data>
+		DEfc8TWGFt8Fc/1/TB7/LU6QVac=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		/LmEIzbTd4xMgYL45UxW4GjKc3s=
+		fYFY77G7V1UePRvbo34vzJOwinI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -104,21 +116,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2wXRUkay+FAVjAAYEtUk4wqhgp5TVKTCNSMT/dvUCuA=
+			xT3wVWHixs52GUNjs6QoXZWbA+0Xzs+nXecHBDPYw64=
 			</data>
 		</dict>
 		<key>Headers/VCSCallLibEventDelegate.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OXi/lCDAiymO9J2hYgpUE7NfOaVPfMtYwvG6Iz8Wsqc=
+			V9m63/VRhQ1eNREy7nS03vfL6rhyhsZ0RDFCv9QXJq0=
 			</data>
 		</dict>
 		<key>Headers/VCSClient.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lxEN9DWE82mxNeOrqt6MQBD0u8MrwAE1kJXUS7/Gfmw=
+			lN4LG3sp7iluZHNR1yaNHzHpzDrhDVOyS2UGGixCi0M=
 			</data>
 		</dict>
 		<key>Headers/VCSClientDelegate.h</key>
@@ -132,14 +144,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eFA2MR2Cm02QMhX3d7YsoABOzSM1mgIdwBzVJAYajes=
+			8gol8RwsmGE84fg870KPuOwYY/YmxuL/q71RpMp3Tms=
 			</data>
 		</dict>
 		<key>Headers/VCSCommonUtils.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3dLIkD+CoHeuDiDq+7UseeHZuLTCWvxgR34FbcFZXGc=
+			3ZDAeDg7QahLUQkncVTtMchgCD/ZdZHNQvYP8j2yhGQ=
 			</data>
 		</dict>
 		<key>Headers/VCSError.h</key>
@@ -160,7 +172,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wa+HHbfvDZbPFgJzrXmatlydH/259QfFYQpaOXvn6vw=
+			uGNUPmYWH+HfcI7wxUbbdunhW4i0XV8TKgCqJ2hE16A=
 			</data>
 		</dict>
 		<key>Headers/VCSKeyCenter.h</key>
@@ -181,7 +193,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DbcSASS9tj0LLBaYUIm+vF3aoHVBMs8ZDVgk1P6BwZs=
+			E238upyJGm3a+5xnPdahR8wmuaPhZ0QyITtAJMVdBw8=
+			</data>
+		</dict>
+		<key>Headers/VCSSdkCloseEvent.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2hisoNzyqmqVKaYKt1OewI865uGyIpFbzKZxJNIXO7g=
+			</data>
+		</dict>
+		<key>Headers/VCSSdkDestroyGate.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			z9GrlJHK27cXLOQ3v2jhTUV8kZ2/oeJTDZ3iPr51cJA=
+			</data>
+		</dict>
+		<key>Headers/VCSVisitorOutcome.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			tAbShfbO7zsApyZiO68kyr91WKqoa2gD7CoJe8DzwVI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

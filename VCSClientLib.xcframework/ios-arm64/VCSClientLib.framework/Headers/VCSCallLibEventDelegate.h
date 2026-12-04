@@ -216,6 +216,12 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (void)onRoomDataReceivedParameter:(NSDictionary *)roomData;
 
+/// 座席同屏批注票据。几何不完整时 Lib 不会回调。
+- (void)onScreenAnnotationTicket:(NSDictionary *)ticket;
+
+/// 座席结束同屏批注。
+- (void)onCloseScreenAnnotation;
+
 /// 同一用户 ID 在别处登录。文案由 Kit 展示，不改变登录和通话状态。
 - (void)onSameUidLogin;
 

@@ -1,24 +1,40 @@
 #!/bin/bash
 set -euo pipefail
 version="$1"
-kit="$2"
-lib="$3"
-rtm="$4"
+shift
 base="https://github.com/ti-net-project/VCSClient-iOS/releases/download/${version}"
-cat > Package.swift <<EOF
-// swift-tools-version: 5.9
-import PackageDescription
-
-let package = Package(
-    name: "VCSClientKit",
-    platforms: [.iOS(.v15)],
-    products: [
-        .library(name: "VCSClientKit", targets: ["VCSClientKit", "VCSClientLib", "AgoraRtmKit"])
-    ],
-    targets: [
-        .binaryTarget(name: "VCSClientKit", url: "${base}/VCSClientKit.xcframework.zip", checksum: "${kit}"),
-        .binaryTarget(name: "VCSClientLib", url: "${base}/VCSClientLib.xcframework.zip", checksum: "${lib}"),
-        .binaryTarget(name: "AgoraRtmKit", url: "${base}/AgoraRtmKit.xcframework.zip", checksum: "${rtm}")
-    ]
-)
-EOF
+names=()
+sums=()
+while [ $# -ge 2 ]; do
+  names+=("$1")
+  sums+=("$2")
+  shift 2
+done
+if [ ${#names[@]} -eq 0 ]; then
+  echo "没有可写入的 xcframework" >&2
+  exit 1
+fi
+{
+  echo "// swift-tools-version: 5.9"
+  echo "import PackageDescription"
+  echo
+  echo "let package = Package("
+  echo "    name: \"VCSClientKit\","
+  echo "    platforms: [.iOS(.v15)],"
+  echo "    products: ["
+  printf "        .library(name: \"VCSClientKit\", targets: ["
+  for i in "${!names[@]}"; do
+    if [ "$i" -gt 0 ]; then
+      printf ", "
+    fi
+    printf "\"%s\"" "${names[$i]}"
+  done
+  echo "])"
+  echo "    ],"
+  echo "    targets: ["
+  for i in "${!names[@]}"; do
+    echo "        .binaryTarget(name: \"${names[$i]}\", url: \"${base}/${names[$i]}.xcframework.zip\", checksum: \"${sums[$i]}\"),"
+  done
+  echo "    ]"
+  echo ")"
+} > Package.swift

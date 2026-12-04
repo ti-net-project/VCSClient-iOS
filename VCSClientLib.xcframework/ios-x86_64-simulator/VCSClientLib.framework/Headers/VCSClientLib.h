@@ -20,7 +20,10 @@ FOUNDATION_EXPORT const unsigned char VCSClientLibVersionString[];
 #import <VCSClientLib/VCSInitOption.h>
 #import <VCSClientLib/VCSCallLib.h>
 #import <VCSClientLib/VCSRtmLoginGate.h>
+#import <VCSClientLib/VCSSdkDestroyGate.h>
+#import <VCSClientLib/VCSSdkCloseEvent.h>
 #import <VCSClientLib/VCSMessage.h>
 #import <VCSClientLib/VCSCommonUtils.h>
+#import <VCSClientLib/VCSVisitorOutcome.h>
 #import <VCSClientLib/NSMutableDictionary+HDKit.h>
 #import <VCSClientLib/NSObject+HDYYModel.h>
