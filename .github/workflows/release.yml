@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   release:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -34,10 +34,10 @@ jobs:
           mkdir -p dist
           for dir in *.xcframework; do
             name="${dir%.xcframework}"
-            ditto -c -k --keepParent "$dir" "dist/${name}.xcframework.zip"
+            zip -r -y -q "dist/${name}.xcframework.zip" "$dir"
           done
           for bundle in *.bundle; do
-            ditto -c -k --keepParent "$bundle" "dist/${bundle}.zip"
+            zip -r -y -q "dist/${bundle}.zip" "$bundle"
           done
 
       - name: 写入 Package.swift 并打标签
@@ -52,7 +52,7 @@ jobs:
           args=()
           for zip in dist/*.xcframework.zip; do
             name="$(basename "$zip" .xcframework.zip)"
-            sum="$(swift package compute-checksum "$zip")"
+            sum="$(sha256sum "$zip" | cut -d' ' -f1)"
             args+=("$name" "$sum")
           done
           bash scripts/write-package.sh "${VERSION}" "${args[@]}"
