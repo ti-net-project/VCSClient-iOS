@@ -31,7 +31,10 @@ NS_ASSUME_NONNULL_BEGIN
 /// 打开链接不再因缺参、空格或 source 拒绝，始终返回 nil。
 + (nullable NSString *)subscribeLinkError:(nullable NSDictionary *)linkParams;
 
-/// 收下链接上的全部参数。不因缺参、空格或 source 拒绝。
+/// SDK 内部使用。发起到结束期间冻结邀请，准备页和结束页仍允许换链。
+@property (class, atomic, assign, getter=isInviteContextProtected) BOOL inviteContextProtected;
+
+/// 接受时返回 nil。呼叫期间返回空串，保留当前邀请。
 /// 发起后参数仍在，重新发起会再带同一份；新链接进来会换掉上一次的参数。
 + (nullable NSString *)acceptSubscribeLink:(nullable NSDictionary *)linkParams;
 

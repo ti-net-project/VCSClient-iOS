@@ -92,7 +92,9 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)videoCall:(VCSCallModel *_Nonnull)model Success:(void (^)(void))successBlock withError:(void (^)(VCSError *error))errorBlock;
 
 /**
- * 接收官方 App 解析出的预约链接参数。通过时返回 nil，并在下一次发起通话时原样放进访客邀请。
+ * 接收宿主解析出的邀请链接参数。返回 nil 才继续初始化、登录和打开页面。
+ * 返回空串表示 SDK 已处理，宿主应结束本次投递。当前页同链静默，呼叫中异链由 SDK 提示。
+ * 非空错误文案由宿主提示。呼叫期间不替换邀请，不在结束后自动处理。
  */
 + (nullable NSString *)acceptSubscribeLink:(nullable NSDictionary<NSString *, NSString *> *)linkParams;
 

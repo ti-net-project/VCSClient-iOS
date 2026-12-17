@@ -82,7 +82,7 @@ NS_ASSUME_NONNULL_BEGIN
 /// - Parameter property: 事件自定义属性(可选)
 -(void)stopViewWithProperty:(nullable NSDictionary *)property;
 
-/// 接收预约链接上的全部 query。通过时返回 nil。
+/// 接收预约链接上的全部 query。通过时返回 nil，呼叫期间保留原邀请并返回空串。
 + (nullable NSString *)acceptSubscribeLink:(nullable NSDictionary *)linkParams;
 
 /// 登录或发起通话失败时丢掉已接收的预约链接参数。
