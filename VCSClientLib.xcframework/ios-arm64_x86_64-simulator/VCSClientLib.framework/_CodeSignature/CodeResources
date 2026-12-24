@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/VCSClient.h</key>
 		<data>
-		f0OqhWdRxNeLixd6JPQ+hCF+kbY=
+		D65VelqGhlfJ8H6bQR3pmQCuDh4=
 		</data>
 		<key>Headers/VCSClientDelegate.h</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/VCSClientLib.h</key>
 		<data>
-		E7aI60ihFIzlIvG6VP9mepeUWWM=
+		tmnSdQh5lit6yPvC5Ic+8CZuPEY=
 		</data>
 		<key>Headers/VCSCommonUtils.h</key>
 		<data>
@@ -47,6 +47,14 @@
 		<key>Headers/VCSErrorCode.h</key>
 		<data>
 		cLai329f4NNamXCtpqwr19HB9KA=
+		</data>
+		<key>Headers/VCSGuanceEnvResolver.h</key>
+		<data>
+		nE82s1HJJC20YlIuYPxi3l6p+Fc=
+		</data>
+		<key>Headers/VCSGuanceRumReporter.h</key>
+		<data>
+		pm7HrMqI93CU3mdceUi/pMMYAUw=
 		</data>
 		<key>Headers/VCSInitOption.h</key>
 		<data>
@@ -78,7 +86,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		LyTzHFdpF+X+65rBBo52JB1GNeA=
+		nIfVi0tvnTIFsa3OPnUzmhsNpfI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -130,7 +138,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DSs7004FbEdrslty3aBFC6EPRRRE5IhnkWMhONeoUOw=
+			aENxZE+TpzmZdCroiJoKSTEyE4RuHeZe6s6WCFWpo7g=
 			</data>
 		</dict>
 		<key>Headers/VCSClientDelegate.h</key>
@@ -144,7 +152,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8gol8RwsmGE84fg870KPuOwYY/YmxuL/q71RpMp3Tms=
+			w4hy60yRl3+6/ZE0AW17YgqHra/I9m8g5kRzj0KdFoA=
 			</data>
 		</dict>
 		<key>Headers/VCSCommonUtils.h</key>
@@ -166,6 +174,20 @@
 			<key>hash2</key>
 			<data>
 			QuhNqaVle4aRs1hUMyL+F2xZoahrXxhOppzLcy0vSrg=
+			</data>
+		</dict>
+		<key>Headers/VCSGuanceEnvResolver.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			D6YZ91WF/prd+M6EUzDz4ON1+3x4pxfZoo7uy4NFamE=
+			</data>
+		</dict>
+		<key>Headers/VCSGuanceRumReporter.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XNmq6Y021iC0xbhikFF7BKbUmo1fNYk64yVfeJnzOM0=
 			</data>
 		</dict>
 		<key>Headers/VCSInitOption.h</key>

@@ -82,6 +82,12 @@ NS_ASSUME_NONNULL_BEGIN
 /// - Parameter property: 事件自定义属性(可选)
 -(void)stopViewWithProperty:(nullable NSDictionary *)property;
 
+/// 上报观测云自定义 action。失败不影响原有流程。
+-(void)reportGuanceAction:(NSString *)actionName property:(nullable NSDictionary *)property;
+
+/// 上报观测云自定义 error。失败不影响原有流程。
+-(void)reportGuanceError:(NSString *)errorName message:(NSString *)message property:(nullable NSDictionary *)property;
+
 /// 接收预约链接上的全部 query。通过时返回 nil，呼叫期间保留原邀请并返回空串。
 + (nullable NSString *)acceptSubscribeLink:(nullable NSDictionary *)linkParams;
 

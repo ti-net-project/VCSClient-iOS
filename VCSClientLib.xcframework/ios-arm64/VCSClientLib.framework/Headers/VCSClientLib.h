@@ -25,5 +25,7 @@ FOUNDATION_EXPORT const unsigned char VCSClientLibVersionString[];
 #import <VCSClientLib/VCSMessage.h>
 #import <VCSClientLib/VCSCommonUtils.h>
 #import <VCSClientLib/VCSVisitorOutcome.h>
+#import <VCSClientLib/VCSGuanceEnvResolver.h>
+#import <VCSClientLib/VCSGuanceRumReporter.h>
 #import <VCSClientLib/NSMutableDictionary+HDKit.h>
 #import <VCSClientLib/NSObject+HDYYModel.h>
